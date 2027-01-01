@@ -4,6 +4,7 @@ permissions:
   contents: write
   actions: write
   issues: write
+  workflows: write   # 允许同步工作流更新 .github/workflows/ 下文件(上游改工作流时必需)
 
 on:
   schedule:
